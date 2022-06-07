@@ -1,4 +1,4 @@
-``` ts
+```ts
     public propertyName: string;
     public translateKey: string;
     public width: number;
