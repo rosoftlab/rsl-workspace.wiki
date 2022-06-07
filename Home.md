@@ -1,3 +1,6 @@
+This is based on [Angular 2 JSON:API](https://github.com/ghidoz/angular2-jsonapi/wiki)
+I have taken this library and removed some funcionality and added other
+
 ## Table of Contents
 - Usage
     - Configuration
