@@ -32,6 +32,12 @@ export class Contract extends BaseModel {
 
     @Attribute({ serializedName: 'approvedById', required: true, formSubGroup: 'step1' })
     approvedById: string
+
+    @Attribute({ serializedName: 'responsableUser' })
+    responsable: User
+
+    @Attribute({ serializedName: 'status',defaultValue:'new' })
+    status: User
 }
 
 ```
@@ -42,6 +48,7 @@ FormGroup({
     id: [{''}],
     contractNo: [{'', Validators.required)}],
     responsable: [{''}],
+    status: [{'new'}],
     step1: new FormGroup({
       responsableId:[{'', Validators.required)}]
       approvedById:[{'', Validators.required)}]
