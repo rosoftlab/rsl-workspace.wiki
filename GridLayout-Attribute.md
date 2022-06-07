@@ -4,13 +4,13 @@ This is the property atribute used to generate the GenericTableComponent columns
 
 | Parameter|Type | Description |
 | ------ | ------ | ------ |
-| `translateKey`|`string`| This is used how to serialize/ deserialize and API property
-| `width`| `PropertyConverter` |This is used if a conversion between the API data and model data is required
-| `grow`|`boolean`|This will generate a `required` FromControl in FormGroup
-| `shrink`|`any`|The defalut value for the FromControl in FormGroup
-| `subProperty`| `string`|This will generate a FormGroup under the main FromGroup with the propery
-| `formating`| `string`|This will generate a FormGroup under the main FromGroup with the propery
-| `format`| `string`|This will generate a FormGroup under the main FromGroup with the propery
-| `order`| `string`|This will generate a FormGroup under the main FromGroup with the propery
-| `textAlign`| `string`|This will generate a FormGroup under the main FromGroup with the propery
+| `translateKey`|`string`|Translation key
+| `width`| <code>number &#124; null</code> |The column width
+| `grow`| <code>0 &#124; 1 = 0<code>|Set the flex-grow to 0 or 1 
+| `shrink`|<code>0 &#124; 1 = 0<code>|Set the flex-shrinkto 0 or 1
+| `subProperty`| <code>string  &#124; null</code>|Used when you want to display a subProperty
+| `formating`| [GridLayoutFormat](https://github.com/rosoftlab/rsl-workspace/wiki/GridLayoutFormat) = GridLayoutFormat.none|Formating of the cell
+| `format`| `string=''`|Used for formating usning the formating parameter
+| `order`| `number = 0`|This will generate a FormGroup under the main FromGroup with the propery
+| `textAlign`|[CellTextAlign](https://github.com/rosoftlab/rsl-workspace/wiki/CellTextAlign) = CellTextAlign.left|Set the style.text-align
 
