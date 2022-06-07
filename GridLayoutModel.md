@@ -1,3 +1,4 @@
+``` ts
     public propertyName: string;
     public translateKey: string;
     public width: number;
@@ -7,3 +8,4 @@
     public format: string;
     public order: number = 0;
     public textAlign: CellTextAlign = CellTextAlign.left;
+```
