@@ -1,10 +1,10 @@
 
-This are the class and prioperty attributes
+This are the class and property attributes
 
 
 ## Attribute
 
-This is a property attributed used to define how the api datat are translated in model property and how to generate the ´FormGroup´
+This is a property attribute used to define how the api datat are translated in model property and how to generate the FormGroup
 
 
 | Parameter|Type | Description |
@@ -56,7 +56,20 @@ FormGroup({
   });
 ```
 
+## GridLayout
+This is the property atribute used to generate the GenericTableComponent columns
 
+| Parameter|Type | Description |
+| ------ | ------ | ------ |
+| `translateKey`|`string`| This is used how to serialize/ deserialize and API property
+| `width`| `PropertyConverter` |This is used if a conversion between the API data and model data is required
+| `grow`|`boolean`|This will generate a `required` FromControl in FormGroup
+| `shrink`|`any`|The defalut value for the FromControl in FormGroup
+| `subProperty`| `string`|This will generate a FormGroup under the main FromGroup with the propery
+| `formating`| `string`|This will generate a FormGroup under the main FromGroup with the propery
+| `format`| `string`|This will generate a FormGroup under the main FromGroup with the propery
+| `order`| `string`|This will generate a FormGroup under the main FromGroup with the propery
+| `textAlign`| `string`|This will generate a FormGroup under the main FromGroup with the propery
 
 
 
