@@ -5,3 +5,6 @@
 ### Attributes
 - [Attribute](https://github.com/rosoftlab/rsl-workspace/wiki/Attribute)
 - [GridLayout](https://github.com/rosoftlab/rsl-workspace/wiki/GridLayout-Attribute)
+### Enums
+- [GridLayoutFormat](https://github.com/rosoftlab/rsl-workspace/wiki/GridLayoutFormat)
+- [CellTextAlign](https://github.com/rosoftlab/rsl-workspace/wiki/CellTextAlign)
