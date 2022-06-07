@@ -11,6 +11,6 @@ This is the property atribute used to generate the GenericTableComponent columns
 | `subProperty`| <code>string  &#124; null</code>|Used when you want to display a subProperty
 | `formating`| [GridLayoutFormat](https://github.com/rosoftlab/rsl-workspace/wiki/GridLayoutFormat) = GridLayoutFormat.none|Formating of the cell
 | `format`| `string=''`|Used for formating usning the formating parameter
-| `order`| `number = 0`|This will generate a FormGroup under the main FromGroup with the propery
+| `order`| `number = 0`|Order of the column in table
 | `textAlign`|[CellTextAlign](https://github.com/rosoftlab/rsl-workspace/wiki/CellTextAlign) = CellTextAlign.left|Set the style.text-align
 
