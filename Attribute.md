@@ -1,7 +1,3 @@
-
-This are the class and property attributes
-
-
 ## Attribute
 
 This is a property attribute used to define how the api datat are translated in model property and how to generate the FormGroup
